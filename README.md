@@ -1,7 +1,3 @@
-# SocialNet
-
-SocialNet is a simple PHP and MySQL social network web application for a school assignment. It uses plain PHP, PHP sessions, MySQL, and PDO prepared statements.
-
 ## Tech Stack
 
 - PHP
@@ -9,32 +5,6 @@ SocialNet is a simple PHP and MySQL social network web application for a school 
 - Nginx
 - Linux
 - Plain HTML and CSS
-
-## Required Assignment Features
-
-- Admin page to create users
-- Sign in with username and password
-- Passwords stored with `password_hash()`
-- Login checked with PHP sessions
-- Home page with logged-in user information
-- List of other users with profile links
-- Setting page to edit profile description
-- Profile page with optional `?owner=username`
-- About page with student information
-- Sign out page
-- PDO prepared statements for SQL queries
-- Output escaping with `htmlspecialchars()`
-
-## Extended Social Features
-
-- Create posts
-- News feed with all posts
-- Like and unlike posts
-- Comment on posts
-- Search users by username or fullname
-- Send friend requests
-- Accept friend requests
-- View friends list
 
 ## Project Structure
 
