@@ -86,8 +86,3 @@ Change these values if your MySQL username or password is different.
 9. Accept friend request.
 10. Sign out.
 
-## Student Information
-
-Student Name: YOUR NAME
-
-Student Number: YOUR STUDENT NUMBER
